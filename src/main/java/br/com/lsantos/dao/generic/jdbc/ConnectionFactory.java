@@ -1,4 +1,4 @@
-package br.com.andyano.dao.generic.jdbc;
+package br.com.lsantos.dao.generic.jdbc;
 
 import java.sql.Connection;
 import java.sql.DriverManager;

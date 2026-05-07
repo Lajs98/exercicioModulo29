@@ -1,6 +1,6 @@
-package br.com.andyano.dao.generic.jdbc.dao;
+package br.com.lsantos.dao.generic.jdbc.dao;
 
-import br.com.andyano.domain.Cliente;
+import br.com.lsantos.domain.Cliente;
 
 import java.util.List;
 

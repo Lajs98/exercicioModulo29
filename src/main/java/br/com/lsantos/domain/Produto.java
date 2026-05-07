@@ -1,10 +1,6 @@
-package br.com.andyano.domain;
+package br.com.lsantos.domain;
 
-/**
- * @author anderson.salviano
- * Criado em: 15/10/2025
- */
-public class Cliente {
+public class Produto {
 
     private Long id;
     private String codigo;

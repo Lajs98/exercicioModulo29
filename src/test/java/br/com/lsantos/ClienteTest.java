@@ -1,8 +1,8 @@
-package br.com.andyano;
+package br.com.lsantos;
 
-import br.com.andyano.dao.generic.jdbc.dao.ClienteDAO;
-import br.com.andyano.dao.generic.jdbc.dao.IClienteDAO;
-import br.com.andyano.domain.Cliente;
+import br.com.lsantos.dao.generic.jdbc.dao.ClienteDAO;
+import br.com.lsantos.dao.generic.jdbc.dao.IClienteDAO;
+import br.com.lsantos.domain.Cliente;
 import org.junit.Assert;
 import org.junit.Test;
 
